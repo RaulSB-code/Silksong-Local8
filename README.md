@@ -52,4 +52,3 @@ Cloth-colour resources are adapted from **Michael4d45's HornetCloakColor 1.16.1*
 
 The mod is distributed under the MIT licence. Third-party notices retain their own attribution.
 
-A Spanish translation is included in `docs/README.es.md`.
