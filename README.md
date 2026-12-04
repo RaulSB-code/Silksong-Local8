@@ -42,7 +42,7 @@ P1 uses the game's control settings. Set the extra players' bindings in F8 and s
 
 Describe the room, what happened just before the problem, the players involved, their input devices and whether you can reproduce it. Include the version shown in F8.
 
-Use **F8 → Reports → Capture report for this room**, then open the reports folder. Attach the relevant JSON, the `Local8-activity` files and `BepInEx/LogOutput.log`. Reports are under `BepInEx/Local8-Reports` in the active game or manager profile. Check files for personal information before sharing them. The mod does not upload reports automatically.
+Use **F8 → Reports** to find your logs. If **Save logs (.zip)** is available, attach the ZIP to a [GitHub issue](https://github.com/RaulSB-code/Silksong-Local8/issues) or to a comment on an existing issue. In older builds, use **Open reports folder** and attach `BepInEx/LogOutput.log` from the active game or manager profile.
 
 ## Development and credits
 
